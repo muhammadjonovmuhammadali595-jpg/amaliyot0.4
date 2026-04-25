@@ -1,0 +1,167 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: black;
+    color: aliceblue;
+    height: 100vh;
+}
+
+header {
+    display: flex;
+    justify-content: center;
+    gap: 300px;
+    margin: 30px 80px;
+}
+
+.list-list__item {
+    margin-right: 900px;
+}
+
+.ul-list {
+    display: flex;
+    gap: 200px;
+    background-color: yellow;
+    border-radius: 30px;
+    padding: 6px 50px;
+    justify-content: center;
+    
+}
+ul, ol {
+    /* border: none; */
+    list-style: none;
+    text-decoration: none;
+    
+}
+
+.span-list {
+    background-color: rgb(255, 69, 69);
+    border-radius: 15px;
+    padding: 4px 20px;
+}
+
+input {
+    background-color: yellow;
+    border-radius: 30px;
+     padding: 15px 20px;
+}
+
+span {
+    background-color: yellow;
+    border-radius: 30px;
+     padding: 15px 20px;
+}
+
+input {
+    border: none;   
+    outline: none;  
+}
+
+
+.yellow-list {
+    color: yellow;
+ 
+}
+
+.speical-list {
+       margin: 0px 123px 0px 90px;
+       margin-top: 91px;
+       font-size: 23px;
+}
+
+.Order-list {
+    padding: 6px 30px;
+    background-color: yellow;
+    border-radius: 25px;
+}
+
+.displey-list{
+    display: flex;
+    justify-content: center;
+    gap: 500px;
+    padding: 123px 0px 90px 0px;
+}
+
+.img-list{
+   margin-top: -100px;
+}
+
+.images-list {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 120px;
+}
+
+.color-list{
+    background-color: rgb(255, 69, 69);
+    border-radius: 30px;
+    padding: 30px 20px;
+}
+
+.list-list {
+     display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between; 
+    background: linear-gradient(180deg, #3a0808 0%, #1a0404 100%);
+    padding: 30px 20px;
+    border-radius: 60px;
+    height: 320px; 
+    
+}
+
+.text {
+    text-align: center;
+    margin-top: 100px;
+    font-size: 30px;
+    
+}
+
+.div-list__item {
+    display: flex;
+     margin-top: 100px;
+    justify-content: center;
+    gap: 112px;
+    text-align: center;
+}
+
+.live-list {
+    display: flex;
+    justify-content: center;
+    margin-top: 90px;
+    gap: 428px;
+    background-color: rgba(255, 255, 255, 0.151);
+    padding: 50px 50px;
+    border-radius: 30px;
+}
+
+.max-buuton {
+    background-color: rgb(255, 69, 69);
+    padding: 6px 30px;
+    border-radius: 25px;
+}
+
+.down-list {
+    display: flex;
+}
+
+.max-list__item {
+    display: flex;
+    justify-content: center;
+    /* gap: 1000px; */
+    align-items: center;
+}
+
+.size-list {
+    font-size: 50px;
+    margin-top: 50px;
+}
+
+.logo-list {
+  margin: 0px ;
+  margin-right: 100px;
+}
